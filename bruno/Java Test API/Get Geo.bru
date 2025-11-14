@@ -1,0 +1,28 @@
+meta {
+  name: Get Geo
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:8080/weather/geo?city=Stow&state=Massachusetts&country=USA
+  body: json
+  auth: inherit
+}
+
+params:query {
+  city: Stow
+  state: Massachusetts
+  country: USA
+}
+
+body:json {
+  {
+    "input": "hello out there"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
